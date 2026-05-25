@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrale Definite</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- MathJax -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Exerciții cu Integrale Definite</h1>
+
+        <div class="integral-box" id="integral"></div>
+
+        <input type="text" id="answer" placeholder="Introdu rezultatul">
+
+        <div class="buttons">
+            <button class="verify" onclick="checkAnswer()">
+                Verifică
+            </button>
+
+            <button class="new" onclick="generateIntegral()">
+                Exercițiu Nou
+            </button>
+        </div>
+
+        <div class="result" id="result"></div>
+
+        <div class="solution" id="solution"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
